@@ -1,26 +1,273 @@
+/* Tailwind v4 entry */
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* optional nudges */
+:root { color-scheme: light; }
+html, body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* ...your existing styles */
+html {
+  scroll-behavior: smooth;
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
+h1, h2, h3, h4, h5, h6, p,
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+* {
+  box-sizing: border-box;
+}
+
+/* ---------- LuxStore micro-animations ---------- */
+
+/* Animated gradient for logo */
+@keyframes lux-gradient-x {
+  0%, 100% { background-position: 0% 50%; }
+  50%      { background-position: 100% 50%; }
+}
+.lux-animate-gradient {
+  background-size: 200% 200%;
+  animation: lux-gradient-x 6s ease infinite;
+}
+
+/* Shiny sweep on hover (subtle) */
+@keyframes lux-shine {
+  0%   { transform: translateX(-120%); opacity: 0; }
+  40%  { opacity: .35; }
+  100% { transform: translateX(120%); opacity: 0; }
+}
+.lux-shine {
+  position: relative;
+  overflow: hidden;
+}
+.lux-shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-120%);
+  background: linear-gradient(115deg, transparent 45%, rgba(255,255,255,.35) 50%, transparent 55%);
+  filter: blur(1px);
+  pointer-events: none;
+}
+.lux-shine:hover::after {
+  animation: lux-shine 900ms ease;
+}
+
+/* Underline that slides in for nav links */
+.lux-underline {
+  position: relative;
+}
+.lux-underline::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: -2px;
+  height: 2px;
+  background: linear-gradient(to right, #6366f1, #7c3aed);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .25s ease;
+}
+.lux-underline:hover::after { transform: scaleX(1); }
+
+/* Badge pop-in */
+@keyframes lux-pop {
+  0%   { transform: scale(.6); opacity: 0; }
+  100% { transform: scale(1);  opacity: 1; }
+}
+.lux-badge-pop { animation: lux-pop .22s ease-out both; }
+
+/* Header appear / elevate on scroll */
+.lux-header {
+  transition: background-color .2s ease, box-shadow .2s ease, border-color .2s ease, transform .2s ease;
+}
+.lux-header-scrolled {
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: saturate(180%) blur(20px);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  border-color: #e5e7eb; /* Tailwind gray-200 */
+  transform: translateY(0);
+}
+
+
+
+/* globals.css */
+.drawer { width: 100vw; }
+@media (min-width: 640px) { .drawer { width: 24rem; } }
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  z-index: 50;
+} 
+.drawer-content {
+  position: fixed;
+  top: 0; bottom: 0; left: 0;
+  width: 100vw;
+  max-width: 24rem;
+  background: white;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+  z-index: 60;
+  transform: translateX(-100%);
+  transition: transform .3s ease;
+}
+.drawer-open .drawer-content { transform: translateX(0); }
+.drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  border-bottom: 1px solid #e5e7eb; /* Tailwind gray-200 */
+}
+.drawer-body {
+  padding: 1rem;
+  overflow-y: auto;
+  height: calc(100vh - 4rem); /* Adjust based on header height */
+}
+.drawer-footer {
+  padding: 1rem;
+  border-top: 1px solid #e5e7eb; /* Tailwind gray-200 */
+}
+.drawer-close-button {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.drawer-close-button:hover {
+  color: #7c3aed; /* Tailwind purple-600 */
+}
+/* End of globals.css */
+
+/* reveal on scroll */
+.reveal { opacity: 0; transform: translateY(12px); transition: opacity .5s ease, transform .5s ease; }
+.reveal.is-inview { opacity: 1; transform: translateY(0); }
+
+/* card raise */
+.card-raise { transition: transform .2s ease, box-shadow .2s ease; will-change: transform; }
+.card-raise:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,.06); }
+
+/* animated hero blobs */
+.hero-blob {
+  background: radial-gradient(closest-side, rgba(99,102,241,.22), rgba(99,102,241,0));
+  filter: blur(20px);
+  border-radius: 9999px;
+  animation: lux-blob 9s ease-in-out infinite alternate;
+  opacity: .9;
+}
+.hero-blob.delay-300 { animation-delay: .3s; }
+@keyframes lux-blob {
+  0%   { transform: translate(0,0) scale(1); }
+  50%  { transform: translate(-12px,8px) scale(1.05); }
+  100% { transform: translate(10px,-10px) scale(1.1); }
+}
+
+/* (optional) your grid helper if not present */
+.grid-products { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+@media (min-width: 640px) { .grid-products { grid-template-columns: repeat(2,1fr); gap: 1.25rem; } }
+@media (min-width: 1024px){ .grid-products { grid-template-columns: repeat(3,1fr); gap: 1.5rem; } }
+/* --- helpers already compatible with Tailwind --- */
+
+/* Mobile drawers (Cart/Wishlist) => full width on phones, 24rem on ≥sm */
+.drawer { width: 100vw; }
+@media (min-width: 640px) { .drawer { width: 24rem; } }
+
+/* Product grid that adapts nicely */
+.grid-products {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+@media (min-width: 640px) { .grid-products { grid-template-columns: repeat(2, 1fr); gap: 1.25rem; } }
+@media (min-width: 1024px) { .grid-products { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; } }
+
+/* Keep media proportions consistent */
+.product-media { aspect-ratio: 4 / 3; width: 100%; object-fit: cover; border-radius: .75rem; }
+
+/* Subtle “reveal” animation (optional, used on home) */
+.reveal { opacity: 0; transform: translateY(8px); transition: opacity .5s ease, transform .5s ease; }
+.reveal.is-inview { opacity: 1; transform: translateY(0); }
+
+.card-raise { transition: transform .25s ease, box-shadow .25s ease; }
+.card-raise:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,0,0,.07); }
+
+/* Nice little blobs behind hero */
+.hero-blob {
+  background: radial-gradient(closest-side, rgba(99,102,241,.15), transparent);
+  border-radius: 50%;
+  filter: blur(12px);
+}
+.delay-300 { animation-delay: .3s; }
+
+/* Reveal + card lift + hero blobs */
+.reveal{opacity:0;transform:translateY(8px);transition:opacity .5s ease,transform .5s ease}
+.reveal.is-inview{opacity:1;transform:translateY(0)}
+.card-raise{transition:transform .25s ease,box-shadow .25s ease}
+.card-raise:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,0,0,.07)}
+.hero-blob{background:radial-gradient(closest-side,rgba(99,102,241,.15),transparent);border-radius:50%;filter:blur(12px)}
+/* Responsive grid used above */
+.grid-products{display:grid;grid-template-columns:1fr;gap:1rem}
+@media (min-width:640px){.grid-products{grid-template-columns:repeat(2,1fr);gap:1.25rem}}
+@media (min-width:1024px){.grid-products{grid-template-columns:repeat(3,1fr);gap:1.5rem}}
+/* Reveal animation */
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity .4s ease, transform .4s ease; }
+.reveal.is-inview { opacity: 1; transform: translateY(0); }
+
+/* Card hover lift */
+.card-raise { transition: transform .2s ease, box-shadow .2s ease; }
+.card-raise:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,.06); }
+
+/* Simple hero blobs */
+.hero-blob {
+  border-radius: 9999px;
+  background: radial-gradient(closest-side, rgba(99,102,241,.25), transparent 70%);
+  animation: blobspin 12s linear infinite;
+  filter: blur(8px);
+}
+.hero-blob.delay-300 { animation-delay: .3s; }
+@keyframes blobspin { to { transform: rotate(360deg); } }
+
+/* Responsive grid helper (if not already present) */
+.grid-products {
+  display: grid; gap: 1rem; grid-template-columns: 1fr;
+}
+@media (min-width: 640px) { .grid-products { grid-template-columns: repeat(2, 1fr); gap: 1.25rem; } }
+@media (min-width: 1024px) { .grid-products { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; } }
+
+/* reveal */
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity .45s ease, transform .45s ease; }
+.reveal.is-inview { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { transition: none; opacity: 1; transform: none; }
+}
+
+/* grid + card hover */
+.grid-products { display: grid; gap: 1.5rem; grid-template-columns: repeat(1, minmax(0,1fr)); }
+@media (min-width: 640px){ .grid-products{ grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (min-width: 1024px){ .grid-products{ grid-template-columns: repeat(3, minmax(0,1fr)); } }
+.card-raise { transition: transform .2s ease, box-shadow .2s ease; }
+.card-raise:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgb(0 0 0 / 7%); }
+
+/* decorative blobs */
+.hero-blob { border-radius: 9999px; background: radial-gradient(closest-side, #6366f1 0%, #a78bfa 40%, transparent 70%); filter: blur(40px); opacity: .25; }
+/* Prevent horizontal scroll on small screens */
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Safe defaults */
+*, *::before, *::after { box-sizing: border-box; }
+
+/* Media should never push layout wider */
+img, video { max-width: 100%; height: auto; display: block; }
+
+/* Drawer width safeguards */
+.drawer { width: 100vw; max-width: 22rem; }

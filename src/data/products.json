@@ -1,0 +1,1643 @@
+
+[
+  {
+    "id": 1,
+    "slug": "premium-wireless-headphones",
+    "name": "Premium Wireless Headphones",
+    "price": 299.99,
+    "originalPrice": 399.99,
+    "rating": 4.8,
+    "reviews": 1247,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&h=400&fit=crop"
+    ],
+    "badge": "Sale"
+  },
+   {
+    "id": 1,
+    "slug": "premium-wireless-headphones",
+    "name": "Premium Wireless Headphones",
+    "price": 299.99,
+    "originalPrice": 399.99,
+    "rating": 4.8,
+    "reviews": 1247,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&h=400&fit=crop"
+    ],
+    "badge": "Sale"
+  },
+  {
+    "id": 2,
+    "slug": "smart-fitness-watch",
+    "name": "Smart Fitness Watch",
+    "price": 249.99,
+    "rating": 4.6,
+    "reviews": 892,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=400&fit=crop"],
+    "badge": "New"
+  },
+  {
+    "id": 3,
+    "slug": "designer-leather-jacket",
+    "name": "Designer Leather Jacket",
+    "price": 189.99,
+    "originalPrice": 299.99,
+    "rating": 4.7,
+    "reviews": 456,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=600&h=400&fit=crop"
+    ],
+    "badge": "Trending"
+  },
+  {
+    "id": 4,
+    "slug": "minimalist-plant-pot-set",
+    "name": "Minimalist Plant Pot Set",
+    "price": 79.99,
+    "rating": 4.4,
+    "reviews": 234,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 5,
+    "slug": "professional-camera-lens",
+    "name": "Professional Camera Lens",
+    "price": 599.99,
+    "rating": 4.9,
+    "reviews": 1893,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1606800052052-a08af7148866?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=600&h=400&fit=crop"
+    ],
+    "badge": "Best Seller"
+  },
+  {
+    "id": 6,
+    "slug": "luxury-silk-scarf",
+    "name": "Luxury Silk Scarf",
+    "price": 129.99,
+    "rating": 4.5,
+    "reviews": 347,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 7,
+    "slug": "ergonomic-office-chair",
+    "name": "Ergonomic Office Chair",
+    "price": 449.99,
+    "originalPrice": 599.99,
+    "rating": 4.7,
+    "reviews": 2341,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?w=600&h=400&fit=crop"
+    ],
+    "badge": "Sale"
+  },
+  {
+    "id": 8,
+    "slug": "mechanical-gaming-keyboard",
+    "name": "Mechanical Gaming Keyboard",
+    "price": 159.99,
+    "rating": 4.8,
+    "reviews": 1567,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1595225476474-87563907a212?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&h=400&fit=crop"
+    ],
+    "badge": "Best Seller"
+  },
+  {
+    "id": 9,
+    "slug": "organic-cotton-bedsheet-set",
+    "name": "Organic Cotton Bedsheet Set",
+    "price": 89.99,
+    "rating": 4.6,
+    "reviews": 678,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 10,
+    "slug": "vintage-aviator-sunglasses",
+    "name": "Vintage Aviator Sunglasses",
+    "price": 179.99,
+    "originalPrice": 249.99,
+    "rating": 4.5,
+    "reviews": 423,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&h=400&fit=crop"
+    ],
+    "badge": "Trending"
+  },
+  {
+    "id": 11,
+    "slug": "portable-bluetooth-speaker",
+    "name": "Portable Bluetooth Speaker",
+    "price": 129.99,
+    "rating": 4.7,
+    "reviews": 1234,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 12,
+    "slug": "ceramic-dinner-plate-set",
+    "name": "Ceramic Dinner Plate Set",
+    "price": 64.99,
+    "rating": 4.3,
+    "reviews": 289,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "slim-fit-chino-pants",
+    "name": "Slim Fit Chino Pants",
+    "price": 69.99,
+    "rating": 4.4,
+    "reviews": 567,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600&h=400&fit=crop"],
+    "badge": "New"
+  },
+  {
+    "id": 14,
+    "slug": "4k-webcam-pro",
+    "name": "4K Webcam Pro",
+    "price": 199.99,
+    "rating": 4.8,
+    "reviews": 934,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1625726411847-8cbb60cc71e6?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1625726411847-8cbb60cc71e6?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1614624532983-4ce03382d63d?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "aromatherapy-diffuser",
+    "name": "Aromatherapy Diffuser",
+    "price": 49.99,
+    "rating": 4.5,
+    "reviews": 1456,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1602874801007-62a0f3a4c9c3?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1602874801007-62a0f3a4c9c3?w=600&h=400&fit=crop"],
+    "badge": "Best Seller"
+  },
+  
+  {
+    "id": 16,
+    "slug": "leather-crossbody-bag",
+    "name": "Leather Crossbody Bag",
+    "price": 149.99,
+    "originalPrice": 199.99,
+    "rating": 4.6,
+    "reviews": 723,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600&h=400&fit=crop"
+    ],
+    "badge": "Sale"
+  },
+  {
+    "id": 17,
+    "slug": "wireless-gaming-mouse",
+    "name": "Wireless Gaming Mouse",
+    "price": 89.99,
+    "rating": 4.7,
+    "reviews": 1092,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1563297007-0686b7003af7?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "bamboo-kitchen-utensil-set",
+    "name": "Bamboo Kitchen Utensil Set",
+    "price": 34.99,
+    "rating": 4.4,
+    "reviews": 445,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 19,
+    "slug": "mens-wool-peacoat",
+    "name": "Men's Wool Peacoat",
+    "price": 249.99,
+    "originalPrice": 349.99,
+    "rating": 4.8,
+    "reviews": 389,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1578932750294-f5075e85f44a?w=600&h=400&fit=crop"
+    ],
+    "badge": "Trending"
+  },
+  {
+    "id": 20,
+    "slug": "noise-cancelling-earbuds",
+    "name": "Noise Cancelling Earbuds",
+    "price": 179.99,
+    "rating": 4.6,
+    "reviews": 2134,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1606841837239-c5a1a4a07af7?w=600&h=400&fit=crop"
+    ],
+    "badge": "Best Seller"
+  },
+  {
+    "id": 21,
+    "slug": "modern-floor-lamp",
+    "name": "Modern Floor Lamp",
+    "price": 159.99,
+    "rating": 4.5,
+    "reviews": 567,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 22,
+    "slug": "designer-sneakers",
+    "name": "Designer Sneakers",
+    "price": 199.99,
+    "rating": 4.7,
+    "reviews": 1823,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=600&h=400&fit=crop"
+    ],
+    "badge": "New"
+  },
+  {
+    "id": 23,
+    "slug": "tablet-stand-aluminum",
+    "name": "Tablet Stand Aluminum",
+    "price": 39.99,
+    "rating": 4.6,
+    "reviews": 789,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1561154464-82e9adf32764?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1561154464-82e9adf32764?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 24,
+    "slug": "velvet-throw-pillows",
+    "name": "Velvet Throw Pillows (Set of 2)",
+    "price": 44.99,
+    "rating": 4.3,
+    "reviews": 334,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 25,
+    "slug": "cashmere-winter-scarf",
+    "name": "Cashmere Winter Scarf",
+    "price": 89.99,
+    "originalPrice": 129.99,
+    "rating": 4.8,
+    "reviews": 456,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=600&h=400&fit=crop"],
+    "badge": "Sale"
+  },
+  {
+    "id": 26,
+    "slug": "smart-led-light-strips",
+    "name": "Smart LED Light Strips",
+    "price": 54.99,
+    "rating": 4.5,
+    "reviews": 1678,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 2,
+    "slug": "smart-fitness-watch",
+    "name": "Smart Fitness Watch",
+    "price": 249.99,
+    "rating": 4.6,
+    "reviews": 892,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=400&fit=crop"],
+    "badge": "New"
+  },
+  {
+    "id": 3,
+    "slug": "designer-leather-jacket",
+    "name": "Designer Leather Jacket",
+    "price": 189.99,
+    "originalPrice": 299.99,
+    "rating": 4.7,
+    "reviews": 456,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=600&h=400&fit=crop"
+    ],
+    "badge": "Trending"
+  },
+  {
+    "id": 4,
+    "slug": "minimalist-plant-pot-set",
+    "name": "Minimalist Plant Pot Set",
+    "price": 79.99,
+    "rating": 4.4,
+    "reviews": 234,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 5,
+    "slug": "professional-camera-lens",
+    "name": "Professional Camera Lens",
+    "price": 599.99,
+    "rating": 4.9,
+    "reviews": 1893,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1606800052052-a08af7148866?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=600&h=400&fit=crop"
+    ],
+    "badge": "Best Seller"
+  },
+  {
+    "id": 6,
+    "slug": "luxury-silk-scarf",
+    "name": "Luxury Silk Scarf",
+    "price": 129.99,
+    "rating": 4.5,
+    "reviews": 347,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 7,
+    "slug": "ergonomic-office-chair",
+    "name": "Ergonomic Office Chair",
+    "price": 449.99,
+    "originalPrice": 599.99,
+    "rating": 4.7,
+    "reviews": 2341,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?w=600&h=400&fit=crop"
+    ],
+    "badge": "Sale"
+  },
+  {
+    "id": 8,
+    "slug": "mechanical-gaming-keyboard",
+    "name": "Mechanical Gaming Keyboard",
+    "price": 159.99,
+    "rating": 4.8,
+    "reviews": 1567,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1595225476474-87563907a212?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&h=400&fit=crop"
+    ],
+    "badge": "Best Seller"
+  },
+  {
+    "id": 9,
+    "slug": "organic-cotton-bedsheet-set",
+    "name": "Organic Cotton Bedsheet Set",
+    "price": 89.99,
+    "rating": 4.6,
+    "reviews": 678,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 10,
+    "slug": "vintage-aviator-sunglasses",
+    "name": "Vintage Aviator Sunglasses",
+    "price": 179.99,
+    "originalPrice": 249.99,
+    "rating": 4.5,
+    "reviews": 423,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&h=400&fit=crop"
+    ],
+    "badge": "Trending"
+  },
+  {
+    "id": 11,
+    "slug": "portable-bluetooth-speaker",
+    "name": "Portable Bluetooth Speaker",
+    "price": 129.99,
+    "rating": 4.7,
+    "reviews": 1234,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 12,
+    "slug": "ceramic-dinner-plate-set",
+    "name": "Ceramic Dinner Plate Set",
+    "price": 64.99,
+    "rating": 4.3,
+    "reviews": 289,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "slim-fit-chino-pants",
+    "name": "Slim Fit Chino Pants",
+    "price": 69.99,
+    "rating": 4.4,
+    "reviews": 567,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600&h=400&fit=crop"],
+    "badge": "New"
+  },
+  {
+    "id": 14,
+    "slug": "4k-webcam-pro",
+    "name": "4K Webcam Pro",
+    "price": 199.99,
+    "rating": 4.8,
+    "reviews": 934,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1625726411847-8cbb60cc71e6?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1625726411847-8cbb60cc71e6?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1614624532983-4ce03382d63d?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "aromatherapy-diffuser",
+    "name": "Aromatherapy Diffuser",
+    "price": 49.99,
+    "rating": 4.5,
+    "reviews": 1456,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1602874801007-62a0f3a4c9c3?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1602874801007-62a0f3a4c9c3?w=600&h=400&fit=crop"],
+    "badge": "Best Seller"
+  },
+  {
+    "id": 16,
+    "slug": "leather-crossbody-bag",
+    "name": "Leather Crossbody Bag",
+    "price": 149.99,
+    "originalPrice": 199.99,
+    "rating": 4.6,
+    "reviews": 723,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600&h=400&fit=crop"
+    ],
+    "badge": "Sale"
+  },
+  {
+    "id": 17,
+    "slug": "wireless-gaming-mouse",
+    "name": "Wireless Gaming Mouse",
+    "price": 89.99,
+    "rating": 4.7,
+    "reviews": 1092,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1527814050087-3793815479db?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1563297007-0686b7003af7?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "bamboo-kitchen-utensil-set",
+    "name": "Bamboo Kitchen Utensil Set",
+    "price": 34.99,
+    "rating": 4.4,
+    "reviews": 445,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 19,
+    "slug": "mens-wool-peacoat",
+    "name": "Men's Wool Peacoat",
+    "price": 249.99,
+    "originalPrice": 349.99,
+    "rating": 4.8,
+    "reviews": 389,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1578932750294-f5075e85f44a?w=600&h=400&fit=crop"
+    ],
+    "badge": "Trending"
+  },
+  {
+    "id": 20,
+    "slug": "noise-cancelling-earbuds",
+    "name": "Noise Cancelling Earbuds",
+    "price": 179.99,
+    "rating": 4.6,
+    "reviews": 2134,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1606841837239-c5a1a4a07af7?w=600&h=400&fit=crop"
+    ],
+    "badge": "Best Seller"
+  },
+  {
+    "id": 21,
+    "slug": "modern-floor-lamp",
+    "name": "Modern Floor Lamp",
+    "price": 159.99,
+    "rating": 4.5,
+    "reviews": 567,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 22,
+    "slug": "designer-sneakers",
+    "name": "Designer Sneakers",
+    "price": 199.99,
+    "rating": 4.7,
+    "reviews": 1823,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=400&fit=crop"
+    ],
+    "badge": "New"
+  },
+  {
+    "id": 23,
+    "slug": "tablet-stand-aluminum",
+    "name": "Tablet Stand Aluminum",
+    "price": 39.99,
+    "rating": 4.6,
+    "reviews": 789,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1561154464-82e9adf32764?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1561154464-82e9adf32764?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 24,
+    "slug": "velvet-throw-pillows",
+    "name": "Velvet Throw Pillows (Set of 2)",
+    "price": 44.99,
+    "rating": 4.3,
+    "reviews": 334,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 25,
+    "slug": "cashmere-winter-scarf",
+    "name": "Cashmere Winter Scarf",
+    "price": 89.99,
+    "originalPrice": 129.99,
+    "rating": 4.8,
+    "reviews": 456,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=600&h=400&fit=crop"],
+    "badge": "Sale"
+  },
+  {
+    "id": 26,
+    "slug": "smart-led-light-strips",
+    "name": "Smart LED Light Strips",
+    "price": 54.99,
+    "rating": 4.5,
+    "reviews": 1678,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1550985543-49bee3167284?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 27,
+    "slug": "marble-coffee-table",
+    "name": "Marble Coffee Table",
+    "price": 399.99,
+    "rating": 4.7,
+    "reviews": 234,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=600&h=400&fit=crop"
+    ],
+    "badge": "Trending"
+  },
+  {
+    "id": 28,
+    "slug": "waterproof-hiking-boots",
+    "name": "Waterproof Hiking Boots",
+    "price": 169.99,
+    "rating": 4.8,
+    "reviews": 1245,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1606107683816-df20d41aebbf?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 29,
+    "slug": "usb-c-multiport-hub",
+    "name": "USB-C Multiport Hub",
+    "price": 79.99,
+    "rating": 4.6,
+    "reviews": 923,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1625948515291-69613efd103f?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1625948515291-69613efd103f?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 30,
+    "slug": "hand-woven-area-rug",
+    "name": "Hand-Woven Area Rug",
+    "price": 279.99,
+    "originalPrice": 399.99,
+    "rating": 4.7,
+    "reviews": 412,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=600&h=400&fit=crop"
+    ],
+    "badge": "Sale"
+  },
+  {
+    "id": 31,
+    "slug": "denim-trucker-jacket",
+    "name": "Denim Trucker Jacket",
+    "price": 119.99,
+    "rating": 4.5,
+    "reviews": 678,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 32,
+    "slug": "wireless-charging-pad",
+    "name": "Wireless Charging Pad",
+    "price": 34.99,
+    "rating": 4.4,
+    "reviews": 1567,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1591290619762-afa2087bbe0d?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1591290619762-afa2087bbe0d?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 33,
+    "slug": "stainless-steel-cookware-set",
+    "name": "Stainless Steel Cookware Set",
+    "price": 299.99,
+    "rating": 4.8,
+    "reviews": 834,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1584990347449-370f6a917153?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1584990347449-370f6a917153?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1556910096-6f5e72db6803?w=600&h=400&fit=crop"
+    ],
+    "badge": "Best Seller"
+  },
+  {
+    "id": 34,
+    "slug": "vintage-analog-watch",
+    "name": "Vintage Analog Watch",
+    "price": 349.99,
+    "originalPrice": 499.99,
+    "rating": 4.9,
+    "reviews": 567,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600&h=400&fit=crop"
+    ],
+    "badge": "Trending"
+  },
+  {
+    "id": 35,
+    "slug": "external-ssd-1tb",
+    "name": "External SSD 1TB",
+    "price": 149.99,
+    "rating": 4.7,
+    "reviews": 2341,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 36,
+    "slug": "bohemian-wall-tapestry",
+    "name": "Bohemian Wall Tapestry",
+    "price": 54.99,
+    "rating": 4.4,
+    "reviews": 445,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1615835678853-ac5b7e37a224?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1615835678853-ac5b7e37a224?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 37,
+    "slug": "athletic-running-shoes",
+    "name": "Athletic Running Shoes",
+    "price": 139.99,
+    "rating": 4.6,
+    "reviews": 2134,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&h=400&fit=crop"
+    ],
+    "badge": "New"
+  },
+  {
+    "id": 38,
+    "slug": "hdmi-cable-8k",
+    "name": "HDMI Cable 8K (10ft)",
+    "price": 29.99,
+    "rating": 4.5,
+    "reviews": 1234,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1591488320449-011701bb6704?w=600&h=400&fit=crop"]
+  },
+  {
+    "id": 39,
+    "slug": "memory-foam-mattress-topper",
+    "name": "Memory Foam Mattress Topper",
+    "price": 129.99,
+    "rating": 4.7,
+    "reviews": 1789,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1631049552057-403cdb8f0658?w=400&h=300&fit=crop",
+    "gallery": ["https://images.unsplash.com/photo-1631049552057-403cdb8f0658?w=600&h=400&fit=crop"]
+  },
+  {
+  "id": 40,
+  "slug": "polarized-sports-sunglasses",
+  "name": "Polarized Sports Sunglasses",
+  "price": 89.99,
+  "originalPrice": 149.99,
+  "rating": 4.5,
+  "reviews": 678,
+  "category": "fashion",
+  "image": "https://picsum.photos/seed/polarized-sports-sunglasses/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/polarized-sports-sunglasses-1/600/400",
+    "https://picsum.photos/seed/polarized-sports-sunglasses-2/600/400"
+  ],
+  "badge": "Sale"
+},
+{
+  "id": 41,
+  "slug": "ring-light-with-tripod",
+  "name": "Ring Light with Tripod",
+  "price": 69.99,
+  "rating": 4.6,
+  "reviews": 1456,
+  "category": "electronics",
+  "image": "https://picsum.photos/seed/ring-light-tripod/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/ring-light-tripod-1/600/400",
+    "https://picsum.photos/seed/ring-light-tripod-2/600/400"
+  ]
+},
+{
+  "id": 42,
+  "slug": "glass-food-storage-containers",
+  "name": "Glass Food Storage Containers",
+  "price": 49.99,
+  "rating": 4.7,
+  "reviews": 923,
+  "category": "home",
+  "image": "https://picsum.photos/seed/glass-food-containers/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/glass-food-containers-1/600/400"
+  ]
+},
+{
+  "id": 43,
+  "slug": "quilted-bomber-jacket",
+  "name": "Quilted Bomber Jacket",
+  "price": 179.99,
+  "rating": 4.6,
+  "reviews": 534,
+  "category": "fashion",
+  "image": "https://picsum.photos/seed/quilted-bomber-jacket/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/quilted-bomber-jacket-1/600/400",
+    "https://picsum.photos/seed/quilted-bomber-jacket-2/600/400"
+  ],
+  "badge": "Trending"
+},
+{
+  "id": 44,
+  "slug": "mechanical-numpad",
+  "name": "Mechanical Numpad",
+  "price": 44.99,
+  "rating": 4.4,
+  "reviews": 345,
+  "category": "electronics",
+  "image": "https://picsum.photos/seed/mechanical-numpad/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/mechanical-numpad-1/600/400"
+  ]
+},
+{
+  "id": 45,
+  "slug": "acacia-wood-cutting-board",
+  "name": "Acacia Wood Cutting Board",
+  "price": 39.99,
+  "rating": 4.8,
+  "reviews": 1123,
+  "category": "home",
+  "image": "https://picsum.photos/seed/acacia-cutting-board/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/acacia-cutting-board-1/600/400",
+    "https://picsum.photos/seed/acacia-cutting-board-2/600/400"
+  ]
+},
+{
+  "id": 46,
+  "slug": "canvas-backpack",
+  "name": "Canvas Backpack",
+  "price": 79.99,
+  "originalPrice": 99.99,
+  "rating": 4.5,
+  "reviews": 789,
+  "category": "fashion",
+  "image": "https://picsum.photos/seed/canvas-backpack/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/canvas-backpack-1/600/400",
+    "https://picsum.photos/seed/canvas-backpack-2/600/400"
+  ],
+  "badge": "Sale"
+},
+{
+  "id": 47,
+  "slug": "smart-thermostat",
+  "name": "Smart Thermostat",
+  "price": 249.99,
+  "rating": 4.7,
+  "reviews": 1567,
+  "category": "electronics",
+  "image": "https://picsum.photos/seed/smart-thermostat/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/smart-thermostat-1/600/400"
+  ],
+  "badge": "New"
+},
+{
+  "id": 48,
+  "slug": "cotton-bath-towel-set",
+  "name": "Cotton Bath Towel Set (6-Piece)",
+  "price": 59.99,
+  "rating": 4.6,
+  "reviews": 1234,
+  "category": "home",
+  "image": "https://picsum.photos/seed/cotton-bath-towel-set/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/cotton-bath-towel-set-1/600/400",
+    "https://picsum.photos/seed/cotton-bath-towel-set-2/600/400"
+  ]
+},
+{
+  "id": 49,
+  "slug": "suede-chelsea-boots",
+  "name": "Suede Chelsea Boots",
+  "price": 189.99,
+  "rating": 4.7,
+  "reviews": 623,
+  "category": "fashion",
+  "image": "https://picsum.photos/seed/suede-chelsea-boots/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/suede-chelsea-boots-1/600/400",
+    "https://picsum.photos/seed/suede-chelsea-boots-2/600/400"
+  ]
+},
+{
+  "id": 50,
+  "slug": "portable-power-bank-20000mah",
+  "name": "Portable Power Bank 20000mAh",
+  "price": 49.99,
+  "rating": 4.5,
+  "reviews": 2456,
+  "category": "electronics",
+  "image": "https://picsum.photos/seed/portable-power-bank/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/portable-power-bank-1/600/400"
+  ],
+  "badge": "Best Seller"
+},
+  
+  {
+    "id": 50,
+    "slug": "portable-power-bank-20000mah",
+    "name": "Portable Power Bank 20000mAh",
+    "price": 49.99,
+    "rating": 4.5,
+    "reviews": 2456,
+    "category": "electronics",
+    "image": "/images/power-bank.jpg",
+    "gallery": ["/images/powerbank-1.jpg"],
+    "badge": "Best Seller"
+  },
+  {
+  "id": 37,
+  "slug": "athletic-running-shoes",
+  "name": "Athletic Running Shoes",
+  "price": 139.99,
+  "rating": 4.6,
+  "reviews": 2134,
+  "category": "fashion",
+  "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop",
+  "gallery": [
+    "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=400&fit=crop",
+    "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&h=400&fit=crop"
+  ],
+  "badge": "New"
+},
+{
+  "id": 38,
+  "slug": "hdmi-cable-8k",
+  "name": "HDMI Cable 8K (10ft)",
+  "price": 29.99,
+  "rating": 4.5,
+  "reviews": 1234,
+  "category": "electronics",
+  "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=400&h=300&fit=crop",
+  "gallery": ["https://images.unsplash.com/photo-1591488320449-011701bb6704?w=600&h=400&fit=crop"]
+},
+{
+  "id": 39,
+  "slug": "memory-foam-mattress-topper",
+  "name": "Memory Foam Mattress Topper",
+  "price": 129.99,
+  "rating": 4.7,
+  "reviews": 1789,
+  "category": "home",
+  "image": "https://images.unsplash.com/photo-1631049552057-403cdb8f0658?w=400&h=300&fit=crop",
+  "gallery": ["https://images.unsplash.com/photo-1631049552057-403cdb8f0658?w=600&h=400&fit=crop"]
+},
+{
+  "id": 40,
+  "slug": "polarized-sports-sunglasses",
+  "name": "Polarized Sports Sunglasses",
+  "price": 89.99,
+  "originalPrice": 149.99,
+  "rating": 4.4,
+  "reviews": 892,
+  "category": "fashion",
+  "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=300&fit=crop",
+  "gallery": ["https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&h=400&fit=crop"],
+  "badge": "Sale"
+},
+{
+  "id": 41,
+  "slug": "wireless-gaming-mouse",
+  "name": "Wireless Gaming Mouse",
+  "price": 79.99,
+  "rating": 4.8,
+  "reviews": 1567,
+  "category": "electronics",
+  "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400&h=300&fit=crop",
+  "gallery": ["https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600&h=400&fit=crop"]
+},
+{
+  "id": 42,
+  "slug": "ceramic-coffee-mug-set",
+  "name": "Ceramic Coffee Mug Set (4 pieces)",
+  "price": 34.99,
+  "originalPrice": 49.99,
+  "rating": 4.3,
+  "reviews": 567,
+  "category": "home",
+  "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcf93a?w=400&h=300&fit=crop",
+  "gallery": ["https://images.unsplash.com/photo-1514228742587-6b1558fcf93a?w=600&h=400&fit=crop"],
+  "badge": "Sale"
+},
+{
+  "id": 43,
+  "slug": "yoga-mat-premium",
+  "name": "Premium Yoga Mat",
+  "price": 45.99,
+  "rating": 4.7,
+  "reviews": 2341,
+  "category": "sports",
+  "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=400&h=300&fit=crop",
+  "gallery": ["https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=600&h=400&fit=crop"]
+},
+{
+  "id": 44,
+  "slug": "bluetooth-noise-cancelling-headphones",
+  "name": "Bluetooth Noise Cancelling Headphones",
+  "price": 199.99,
+  "originalPrice": 299.99,
+  "rating": 4.9,
+  "reviews": 3123,
+  "category": "electronics",
+  "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop",
+  "gallery": ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=400&fit=crop"],
+  "badge": "Best Seller"
+},
+{
+  "id": 45,
+  "slug": "organic-cotton-t-shirt",
+  "name": "Organic Cotton T-Shirt",
+  "price": 24.99,
+  "rating": 4.2,
+  "reviews": 789,
+  "category": "fashion",
+  "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop",
+  "gallery": ["https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=400&fit=crop"]
+},
+{
+  "id": 46,
+  "slug": "stainless-steel-water-bottle",
+  "name": "Stainless Steel Water Bottle (1L)",
+  "price": 29.99,
+  "rating": 4.6,
+  "reviews": 1456,
+  "category": "sports",
+  "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&h=300&fit=crop",
+  "gallery": ["https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&h=400&fit=crop"]
+},
+{
+  "id": 47,
+  "slug": "wooden-desk-organizer",
+  "name": "Wooden Desk Organizer",
+  "price": 39.99,
+  "rating": 4.4,
+  "reviews": 432,
+  "category": "home",
+  "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop",
+  "gallery": ["https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&h=400&fit=crop"]
+},
+{
+  "id": 48,
+  "slug": "fitness-tracker-smartwatch",
+  "name": "Fitness Tracker Smartwatch",
+  "price": 149.99,
+  "originalPrice": 199.99,
+  "rating": 4.5,
+  "reviews": 2789,
+  "category": "electronics",
+  "image": "https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=400&h=300&fit=crop",
+  "gallery": ["https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=600&h=400&fit=crop"],
+  "badge": "Sale"
+},
+{
+  "id": 40,
+  "slug": "polarized-sports-sunglasses",
+  "name": "Polarized Sports Sunglasses",
+  "price": 89.99,
+  "originalPrice": 149.99,
+  "rating": 4.5,
+  "reviews": 678,
+  "category": "fashion",
+  "image": "https://picsum.photos/seed/polarized-sports-sunglasses/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/polarized-sports-sunglasses-1/600/400",
+    "https://picsum.photos/seed/polarized-sports-sunglasses-2/600/400"
+  ],
+  "badge": "Sale"
+},
+{
+  "id": 41,
+  "slug": "ring-light-with-tripod",
+  "name": "Ring Light with Tripod",
+  "price": 69.99,
+  "rating": 4.6,
+  "reviews": 1456,
+  "category": "electronics",
+  "image": "https://picsum.photos/seed/ring-light-tripod/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/ring-light-tripod-1/600/400",
+    "https://picsum.photos/seed/ring-light-tripod-2/600/400"
+  ]
+},
+{
+  "id": 42,
+  "slug": "glass-food-storage-containers",
+  "name": "Glass Food Storage Containers",
+  "price": 49.99,
+  "rating": 4.7,
+  "reviews": 923,
+  "category": "home",
+  "image": "https://picsum.photos/seed/glass-food-containers/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/glass-food-containers-1/600/400"
+  ]
+},
+{
+  "id": 43,
+  "slug": "quilted-bomber-jacket",
+  "name": "Quilted Bomber Jacket",
+  "price": 179.99,
+  "rating": 4.6,
+  "reviews": 534,
+  "category": "fashion",
+  "image": "https://picsum.photos/seed/quilted-bomber-jacket/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/quilted-bomber-jacket-1/600/400",
+    "https://picsum.photos/seed/quilted-bomber-jacket-2/600/400"
+  ],
+  "badge": "Trending"
+},
+{
+  "id": 44,
+  "slug": "mechanical-numpad",
+  "name": "Mechanical Numpad",
+  "price": 44.99,
+  "rating": 4.4,
+  "reviews": 345,
+  "category": "electronics",
+  "image": "https://picsum.photos/seed/mechanical-numpad/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/mechanical-numpad-1/600/400"
+  ]
+},
+{
+  "id": 45,
+  "slug": "acacia-wood-cutting-board",
+  "name": "Acacia Wood Cutting Board",
+  "price": 39.99,
+  "rating": 4.8,
+  "reviews": 1123,
+  "category": "home",
+  "image": "https://picsum.photos/seed/acacia-cutting-board/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/acacia-cutting-board-1/600/400",
+    "https://picsum.photos/seed/acacia-cutting-board-2/600/400"
+  ]
+},
+{
+  "id": 46,
+  "slug": "canvas-backpack",
+  "name": "Canvas Backpack",
+  "price": 79.99,
+  "originalPrice": 99.99,
+  "rating": 4.5,
+  "reviews": 789,
+  "category": "fashion",
+  "image": "https://picsum.photos/seed/canvas-backpack/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/canvas-backpack-1/600/400",
+    "https://picsum.photos/seed/canvas-backpack-2/600/400"
+  ],
+  "badge": "Sale"
+},
+{
+  "id": 47,
+  "slug": "smart-thermostat",
+  "name": "Smart Thermostat",
+  "price": 249.99,
+  "rating": 4.7,
+  "reviews": 1567,
+  "category": "electronics",
+  "image": "https://picsum.photos/seed/smart-thermostat/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/smart-thermostat-1/600/400"
+  ],
+  "badge": "New"
+},
+{
+  "id": 48,
+  "slug": "cotton-bath-towel-set",
+  "name": "Cotton Bath Towel Set (6-Piece)",
+  "price": 59.99,
+  "rating": 4.6,
+  "reviews": 1234,
+  "category": "home",
+  "image": "https://picsum.photos/seed/cotton-bath-towel-set/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/cotton-bath-towel-set-1/600/400",
+    "https://picsum.photos/seed/cotton-bath-towel-set-2/600/400"
+  ]
+},
+{
+  "id": 49,
+  "slug": "suede-chelsea-boots",
+  "name": "Suede Chelsea Boots",
+  "price": 189.99,
+  "rating": 4.7,
+  "reviews": 623,
+  "category": "fashion",
+  "image": "https://picsum.photos/seed/suede-chelsea-boots/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/suede-chelsea-boots-1/600/400",
+    "https://picsum.photos/seed/suede-chelsea-boots-2/600/400"
+  ]
+},
+{
+  "id": 50,
+  "slug": "portable-power-bank-20000mah",
+  "name": "Portable Power Bank 20000mAh",
+  "price": 49.99,
+  "rating": 4.5,
+  "reviews": 2456,
+  "category": "electronics",
+  "image": "https://picsum.photos/seed/portable-power-bank/400/300",
+  "gallery": [
+    "https://picsum.photos/seed/portable-power-bank-1/600/400"
+  ],
+  "badge": "Best Seller"
+},
+{
+  "id": 40,
+  "slug": "polarized-sports-sunglasses",
+  "name": "Polarized Sports Sunglasses",
+  "price": 89.99,
+  "originalPrice": 149.99,
+  "rating": 4.5,
+  "reviews": 678,
+  "category": "fashion",
+  "image": "https://images.unsplash.com/photo-1531391449213-1d94cdb05b43?w=400&h=300&fit=crop",
+  "gallery": [
+    "https://images.unsplash.com/photo-1531391449213-1d94cdb05b43?w=600&h=400&fit=crop",
+    "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=600&h=400&fit=crop"
+  ],
+  "badge": "Sale"
+},
+{
+  "id": 41,
+  "slug": "ring-light-with-tripod",
+  "name": "Ring Light with Tripod",
+  "price": 69.99,
+  "rating": 4.6,
+  "reviews": 1456,
+  "category": "electronics",
+  "image": "https://images.unsplash.com/photo-1593642532400-2682810df593?w=400&h=300&fit=crop",
+  "gallery": [
+    "https://images.unsplash.com/photo-1593642532400-2682810df593?w=600&h=400&fit=crop",
+    "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?w=600&h=400&fit=crop"
+  ]
+},
+{
+  "id": 42,
+  "slug": "glass-food-storage-containers",
+  "name": "Glass Food Storage Containers",
+  "price": 49.99,
+  "rating": 4.7,
+  "reviews": 923,
+  "category": "home",
+  "image": "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?w=400&h=300&fit=crop",
+  "gallery": [
+    "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?w=600&h=400&fit=crop"
+  ]
+},
+{
+  "id": 43,
+  "slug": "quilted-bomber-jacket",
+  "name": "Quilted Bomber Jacket",
+  "price": 179.99,
+  "rating": 4.6,
+  "reviews": 534,
+  "category": "fashion",
+  "image": "https://images.unsplash.com/photo-1593032465174-88d7c8a2f615?w=400&h=300&fit=crop",
+  "gallery": [
+    "https://images.unsplash.com/photo-1593032465174-88d7c8a2f615?w=600&h=400&fit=crop",
+    "https://images.unsplash.com/photo-1585240522389-0c2328b4cd2a?w=600&h=400&fit=crop"
+  ],
+  "badge": "Trending"
+},
+{
+  "id": 44,
+  "slug": "mechanical-numpad",
+  "name": "Mechanical Numpad",
+  "price": 44.99,
+  "rating": 4.4,
+  "reviews": 345,
+  "category": "electronics",
+  "image": "https://images.unsplash.com/photo-1592238339352-40d731cfa923?w=400&h=300&fit=crop",
+  "gallery": [
+    "https://images.unsplash.com/photo-1592238339352-40d731cfa923?w=600&h=400&fit=crop"
+  ]
+},
+{
+  "id": 45,
+  "slug": "acacia-wood-cutting-board",
+  "name": "Acacia Wood Cutting Board",
+  "price": 39.99,
+  "rating": 4.8,
+  "reviews": 1123,
+  "category": "home",
+  "image": "https://images.unsplash.com/photo-1542444459-4702731abb1a?w=400&h=300&fit=crop",
+  "gallery": [
+    "https://images.unsplash.com/photo-1542444459-4702731abb1a?w=600&h=400&fit=crop",
+    "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600&h=400&fit=crop"
+  ]
+},
+ {
+    "id": 48,
+    "slug": "fitness-tracker-smartwatch",
+    "name": "Fitness Tracker Smartwatch",
+    "price": 149.99,
+    "rating": 4.5,
+    "reviews": 2789,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=600&h=400&fit=crop"
+    ],
+    "badge": "Best Seller"
+  },
+  {
+    "id": 49,
+    "slug": "portable-bluetooth-speaker",
+    "name": "Portable Bluetooth Speaker",
+    "price": 59.99,
+    "rating": 4.5,
+    "reviews": 1245,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 50,
+    "slug": "stainless-steel-coffee-thermos",
+    "name": "Stainless Steel Coffee Thermos",
+    "price": 32.99,
+    "rating": 4.7,
+    "reviews": 876,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 51,
+    "slug": "leather-office-chair",
+    "name": "Leather Office Chair",
+    "price": 249.99,
+    "rating": 4.4,
+    "reviews": 542,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 52,
+    "slug": "wireless-earbuds",
+    "name": "Wireless Earbuds",
+    "price": 129.99,
+    "rating": 4.6,
+    "reviews": 2103,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1590658165737-15a047b8b5e3?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590658165737-15a047b8b5e3?w=600&h=400&fit=crop"
+    ],
+    "badge": "Best Seller"
+  },
+  {
+    "id": 53,
+    "slug": "yoga-pants",
+    "name": "Yoga Pants",
+    "price": 45.99,
+    "rating": 4.3,
+    "reviews": 965,
+    "category": "sports",
+    "image": "https://images.unsplash.com/photo-1588580000645-47c763b6f6bc?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1588580000645-47c763b6f6bc?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 54,
+    "slug": "mechanical-keyboard",
+    "name": "Mechanical Keyboard",
+    "price": 89.99,
+    "rating": 4.8,
+    "reviews": 1876,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1601445638532-3c6f6c3aa1d6?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1601445638532-3c6f6c3aa1d6?w=600&h=400&fit=crop"
+    ],
+    "badge": "Best Seller"
+  },
+  {
+    "id": 55,
+    "slug": "ceramic-plant-pot",
+    "name": "Ceramic Plant Pot",
+    "price": 24.99,
+    "rating": 4.2,
+    "reviews": 321,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 56,
+    "slug": "fitness-resistance-bands",
+    "name": "Fitness Resistance Bands",
+    "price": 34.99,
+    "rating": 4.5,
+    "reviews": 1104,
+    "category": "sports",
+    "image": "https://images.unsplash.com/photo-1530825894095-9c184b068fcb?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1530825894095-9c184b068fcb?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 57,
+    "slug": "denim-jacket",
+    "name": "Denim Jacket",
+    "price": 79.99,
+    "rating": 4.4,
+    "reviews": 654,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 58,
+    "slug": "smart-home-light-bulb",
+    "name": "Smart Home Light Bulb",
+    "price": 19.99,
+    "rating": 4.1,
+    "reviews": 1897,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1511882150382-421056c89033?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1511882150382-421056c89033?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 59,
+    "slug": "wooden-cutting-board",
+    "name": "Wooden Cutting Board",
+    "price": 39.99,
+    "rating": 4.6,
+    "reviews": 723,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1556909114-4d0d853e5e2d?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1556909114-4d0d853e5e2d?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 60,
+    "slug": "running-shorts",
+    "name": "Running Shorts",
+    "price": 29.99,
+    "rating": 4.3,
+    "reviews": 887,
+    "category": "sports",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=300&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=400&fit=crop"
+    ]
+  },
+  {
+    "id": 61,
+    "slug": "grey-wood-desk-organizer",
+    "name": "Grey Wood Desk Organizer",
+    "price": 35.00,
+    "rating": 4.5,
+    "reviews": 58,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop&auto=format",
+    "gallery": [
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&h=400&fit=crop&auto=format"
+    ]
+  },
+  {
+    "id": 62,
+    "slug": "mahogany-pen-holder",
+    "name": "Mahogany Pen Holder",
+    "price": 46.00,
+    "rating": 4.7,
+    "reviews": 58,
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop&auto=format",
+    "gallery": [
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&h=400&fit=crop&auto=format"
+    ]
+  }
+
+
+]
